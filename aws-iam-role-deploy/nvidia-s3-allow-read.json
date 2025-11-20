@@ -1,0 +1,19 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "NvidiaS3AllowRead",
+            "Effect": "Allow",
+            "Action": [
+                "s3:Get*",
+                "s3:List*",
+                "s3:Describe*"
+            ],
+            "Resource": [
+                "arn:aws:s3:::ec2-windows-nvidia-drivers*",
+                "arn:aws:s3:::ec2-linux-nvidia-drivers*",
+                "arn:aws:s3:::nvidia-gaming*"
+            ]
+        }
+    ]
+}
